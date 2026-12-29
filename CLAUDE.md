@@ -11,7 +11,7 @@ Trang học cụm Tố tụng – hình sự (cum_id TT, 8 môn): Luật Hình s
 - Sheet phải để "Bất kỳ ai có đường liên kết – Người xem"; không đọc được thì trang hiện bản lưu nhúng trong `<script id="snap">`. Dựng lại bản lưu: xuất Sheet ra xlsx, lấy 4 tab MUC, NOI_DUNG, CSPL, SUY_LUAN thành mảng (dòng đầu là tiêu đề), nhúng vào thẻ đó, đổi khóa `ngay`.
 - Liên kết sâu: `#mã nhóm`, `#mã mục`, `#ND-…`, `#CS-…`, `#SL-…`. Kiểm liên kết gãy: mở trang với `?kiem=1`.
 - Cột `lien_quan` nhận mã nhóm có trên trang này, hoặc mã cụm khác có tiền tố (KN:mã, DS:mã, DNTM:mã); mã lạ bị bỏ qua và `?kiem=1` liệt kê.
-- Trong bộ đọc chung, `CUM_NAO.TT` đang để trống, nên trang cụm khác chưa tự nối sang TT:mã. Muốn nối thì sửa `CUM_NAO` ở bo-doc.js thành `TT: 'HT-007'` (repo Ky-nang-lap-luan-phap-ly, cần anh đồng ý "sửa lên app" repo đó).
+- Từ 29/12/2026 bộ đọc chung đã để `CUM_NAO.TT = 'HT-007'` (anh Phát nói "sửa lên app"). Liên kết TT:mã từ trang cụm khác chỉ sáng khi url_html của HT-007 ở DANH_MUC_NAO là trang github.io của repo này (cần bật GitHub Pages: Settings > Pages > nhánh main, thư mục gốc).
 - Mỗi căn cứ gắn nhãn "quy định rõ" / "quan điểm hoặc thực tiễn áp dụng" / "chưa xác minh"; cột ma_aqua hiện ở bảng căn cứ.
 - Sửa CSS phải kiểm tra lại toàn trang ở cỡ hẹp (360), thường, rộng (1440, 2560 px).
 
